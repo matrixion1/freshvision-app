@@ -4,8 +4,8 @@ FreshVision looks at a photo of a fruit and says whether it looks fresh or rotte
 
 ## Install or update
 
-1. Open the [newest version](https://github.com/matrixion1/freshvision-app/releases/latest) on your Android phone.
-2. Tap the file **FreshVision-….apk** and open it when it has loaded.
+1. On your Android phone, tap [**Download FreshVision**](https://github.com/matrixion1/freshvision-app/releases/latest/download/FreshVision.apk).
+2. Open the file when it is downloaded. If your phone says that the app does not fit, take the [file for old phones](https://github.com/matrixion1/freshvision-app/releases/latest/download/old-phones.apk).
 3. Android may ask you to allow installs from your browser. Then tap **Install** or **Update**.
 
 Do not remove the old version first: your saved scans stay when you install over it.
