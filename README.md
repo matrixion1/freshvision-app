@@ -12,7 +12,7 @@ Do not remove the old version first: your saved scans stay when you install over
 
 ## Good to know
 
-- FreshVision knows bananas, strawberries and tomatoes, fresh and rotten.
-- Photos are checked on your phone. The app asks once if it may send your scans to the maker, to improve FreshVision. They are only sent if you say yes, and you can turn it off.
+- FreshVision knows nine fruits: apple, banana, grape, guava, jujube, orange, pomegranate, strawberry and tomato. It is still learning the ones marked "learning" in the app (all but banana, strawberry and tomato) and is often wrong about them. Scan them and correct the answer: that helps the most.
+- Photos are checked on your phone. The app asks if it may send your scans to the maker, to improve FreshVision. They are only sent if you say yes, and you can turn it off.
 - Besides that, the app uses the internet only to look for a new version.
 - FreshVision can be wrong and only sees the outside of a fruit. It is not a food-safety guarantee: if in doubt, throw it out.
